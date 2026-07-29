@@ -1,0 +1,21 @@
+/* Kita biarkan kosong atau isi ini saja untuk warna dasar */
+:root {
+  background-color: #050505;
+  color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #050505;
+}
+
+/* Menghilangkan scrollbar tapi tetap bisa di-scroll */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
